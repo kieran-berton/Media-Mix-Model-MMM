@@ -1,0 +1,122 @@
+{
+  "created_at": "2026-12-31T20:21:11.055377",
+  "source_notebook": "01_data_prep_and_eda.ipynb",
+  "target_notebook": "02_bayesian_mmm.ipynb",
+  "panel_shape": {
+    "n_rows": 6240,
+    "n_geos": 40,
+    "n_weeks": 156,
+    "week_start": "2021-01-25",
+    "week_end": "2024-01-15"
+  },
+  "train_end": "FULL_SAMPLE_PROTOTYPE",
+  "max_lag": 6,
+  "columns": {
+    "target_raw": "Revenue",
+    "target_scaled": "y_scaled",
+    "population": "population",
+    "media_raw": [
+      "Channel0_spend",
+      "Channel1_spend",
+      "Channel2_spend",
+      "Channel3_spend",
+      "Channel4_spend"
+    ],
+    "media_scaled": [
+      "Channel0_spend_scaled",
+      "Channel1_spend_scaled",
+      "Channel2_spend_scaled",
+      "Channel3_spend_scaled",
+      "Channel4_spend_scaled"
+    ],
+    "pos_controls_raw": [
+      "Organic_channel0_impression",
+      "Promo"
+    ],
+    "pos_controls_scaled": [
+      "Organic_channel0_impression_scaled",
+      "Promo_scaled"
+    ],
+    "signed_controls_raw": [
+      "competitor_sales_control",
+      "sentiment_score_control"
+    ],
+    "signed_controls_scaled": [
+      "competitor_sales_control_z",
+      "sentiment_score_control_z"
+    ]
+  },
+  "scaling_anchors": {
+    "rev_anchor_per_capita": 0.38656279947510525,
+    "media_anchors_per_capita": {
+      "Channel0_spend": 0.013530888506431468,
+      "Channel1_spend": 0.012837442944330377,
+      "Channel2_spend": 0.009826958810084411,
+      "Channel3_spend": 0.026629302831241274,
+      "Channel4_spend": 0.016164137831521666
+    },
+    "pos_control_anchors_per_capita": {
+      "Organic_channel0_impression": 1.4552729861331801,
+      "Promo": 2.2224270804642034e-06
+    },
+    "signed_control_stats": {
+      "competitor_sales_control": {
+        "mean": -0.044412001848237175,
+        "std": 1.2100669813081917
+      },
+      "sentiment_score_control": {
+        "mean": -0.0336750954625,
+        "std": 1.1754781141478525
+      }
+    }
+  },
+  "spend_shares": {
+    "Channel0_spend": 0.184524,
+    "Channel1_spend": 0.142694,
+    "Channel2_spend": 0.055033,
+    "Channel3_spend": 0.400289,
+    "Channel4_spend": 0.217459
+  },
+  "vif_snapshot": [
+    {
+      "feature": "Channel0_spend_scaled",
+      "vif": 1.38764616828504
+    },
+    {
+      "feature": "Channel1_spend_scaled",
+      "vif": 1.2255416998687383
+    },
+    {
+      "feature": "Channel2_spend_scaled",
+      "vif": 1.6954203270493429
+    },
+    {
+      "feature": "Channel3_spend_scaled",
+      "vif": 2.3793601747967554
+    },
+    {
+      "feature": "Channel4_spend_scaled",
+      "vif": 1.752454505641937
+    },
+    {
+      "feature": "Organic_channel0_impression_scaled",
+      "vif": 1.5865092098368367
+    },
+    {
+      "feature": "Promo_scaled",
+      "vif": 1.2716792376316164
+    },
+    {
+      "feature": "competitor_sales_control_z",
+      "vif": 2.3189606144469193
+    },
+    {
+      "feature": "sentiment_score_control_z",
+      "vif": 2.4178076633409686
+    }
+  ],
+  "artifacts": {
+    "scaled_grid_path": "scaled_grid.pkl",
+    "format": "pickle"
+  }
+}
